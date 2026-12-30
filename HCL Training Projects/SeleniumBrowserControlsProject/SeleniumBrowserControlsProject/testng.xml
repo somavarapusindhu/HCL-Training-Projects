@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Browser Controls Suite" verbose="1">
+ <test name="Browser Controls Tests">
+  <classes>
+   <class name="tests.BrowserLaunchAndWindowTests"/>
+   <class name="tests.DemoBlazeJourneyTests"/>
+   <class name="tests.WindowAndDialogTests"/>
+   <class name="tests.FrameTests"/>
+   <class name="tests.CookieAndTimeoutTests"/>
+   <class name="tests.SessionTerminationTests"/>
+  </classes>
+ </test>
+</suite>
